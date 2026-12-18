@@ -3,8 +3,11 @@
 
 ## Introduction
 
-As a job seeker, I’ve always been surprised by the lack of data exploring the most optimal jobs and skills in the data science market. I set out to understand what skills top employers request and how to land more pay.
+Understanding the relationship between skills, job roles, and salaries is essential for anyone looking to build a career in the data industry.
 
+In this project, I explored real-world data science job postings to identify the most in-demand skills, understand salary variations across different regions, and investigate whether acquiring additional skills can lead to better-paying opportunities.
+
+The goal was to use Excel's data analysis capabilities to uncover meaningful insights that can help aspiring data professionals make more informed career decisions.
 ### Questions to Analyze
 
 To understand the data science job market, I asked the following:
@@ -26,14 +29,14 @@ The following Excel skills were utilized for analysis:
 
 ### Data Jobs Dataset
 
-The dataset used for this project contains real-world data science job information from 2023.
+For this project, I worked with a dataset containing real-world data science job posting information from 2023.
 
-It includes detailed information on:
+The dataset includes information about:
 
-- **👨‍💼 Job titles**
-- **💰 Salaries**
-- **📍 Locations**
-- **🛠️ Skills**
+- 👨‍💼 **Job titles**
+- 💰 **Salaries**
+- 📍 **Job locations**
+- 🛠️ **Required skills**
 
 ## 1️⃣ Do more skills get you better pay?
 
@@ -176,6 +179,10 @@ It includes detailed information on:
 
 ## Conclusion
 
-As a data enthusiast and former job seeker, I embarked on this Excel-based project to uncover valuable insights about the data science job market. Using a dataset I've curated from real-world job postings, I analyzed job titles, salaries, locations, and essential skills. By leveraging Excel features like Power Query, PivotTables, DAX, and charts, I discovered key correlations between multiple skills and higher salaries, particularly in Python, SQL, and cloud technologies. 
+Through this Excel-based data analysis project, I explored the data science job market to understand salary trends, geographical differences, and the skills most valued by employers.
 
-I hope this project serves as a practical guide for data professionals and provides an overview of the skills needed for higher-paying roles.
+By leveraging Excel features such as Power Query, Power Pivot, DAX, PivotTables, and PivotCharts, I was able to transform raw job posting data into meaningful insights.
+
+Some of the key findings include the relationship between the number of skills required and median salaries, the salary differences across geographical regions, and the importance of technical skills such as SQL, Python, and cloud technologies.
+
+This project helped me strengthen my practical Excel skills while developing a better understanding of how data analysis can be used to explore real-world employment trends.
